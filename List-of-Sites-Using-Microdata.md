@@ -1,4 +1,4 @@
 There are not many sites using Microdata, so here is a list of a few that this library can be tested with:
 
-* [Trust a Friend](http://trustafriend.com) Temporarily switched to microformats, but will be back to microdata soon using the new [schema.org](http://schema.org) vocabularies.
+* [Mida Project Page](http://lawrencewoodman.github.com/mida/) Uses microdata to describe the copyright holder on the [license](http://lawrencewoodman.github.com/mida/contributing/).
 * [Techtinkering](http://techtinkering.com) Uses [schema.org](http://schema.org) vocabularies to markup book reviews.
