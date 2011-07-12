@@ -1,7 +1,7 @@
 There are not many sites using Microdata, so here is a list of a few that this library can be tested with.  Please add any further sites to the top.
 
 ### Using [schema.org](http://schema.org) Vocabularies
-* [Media Decay](http://www.mediadecay.com/) Microdata is used to describe Music, Films, TV and Books.  Example: [Punching the Clown Moview Review](http://www.mediadecay.com/movie_review/punching-the-clown/)
+* [Media Decay](http://www.mediadecay.com/) Microdata is used to describe Music, Films, TV and Books.  Example: [Punching the Clown Movie Review](http://www.mediadecay.com/movie_review/punching-the-clown/)
 * [Indianapolis Museum of Art](http://www.imamuseum.org/art/collections) Microdata is used to describe items in the collection.  Example: [Roman Capriccio: The Pantheon and Other Monuments](http://www.imamuseum.org/art/collections/artwork/roman-capriccio-pantheon-and-other-monuments-panini-giovanni-paolo). Note that the example does miss out the name of the work in the Microdata.
 * [Steve: The Museum Social Tagging Project](http://tagger.steve.museum/) A place where you can help museums describe their collections.  Example: [Soap Bubbles](http://tagger.steve.museum/steve/object/35007?offset=4)
 * [Trust a Friend](http://trustafriend.com) A review site using Microdata to describe the items reviewed.  Example: [The Dog (Toby Carvery), Over, Gloucestershire](http://trustafriend.com/reviews/the-dog-toby-carvery-over-gloucester/)
