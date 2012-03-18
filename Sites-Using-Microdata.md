@@ -1,6 +1,7 @@
 There are not many sites using Microdata, so here is a list of a few that this library can be tested with.  Please add any further sites to the top.
 
 ### Using [schema.org](http://schema.org) Vocabularies
+* [Voyagepedia](http://fr.voyagepedia.org/) A French travel encyclopedia using mainly Microdata for tourist attractions and guides. Example: [Guide to Seychelles](http://fr.voyagepedia.org/voyage-seychelles) 
 * [US Insurance Net](http://www.usinsurancenet.com/) Microdata mainly used for insurance company reviews.  Example: [Progressive Insurance Reviews](http://usinsurancenet.com/reviews/progressive/). 
 * [The Telegraph](http://www.telegraph.co.uk/) A British Newspaper marking up its restaurant reviews.  Example: [Bunga Bunga, London, restaurant review](http://www.telegraph.co.uk/foodanddrink/restaurants/8749302/Bunga-Bunga-London-restaurant-review.html).  _Is marked up slightly incorrectly, where they have put the address and contact details in the reviewBody, instead of separating it out and marking that up separately_.
 * [Durch Schmutzige Strassen](http://strassen-030.de/) Blog maintained by Mathias Roth.  Uses lots of general page mark-up such as:  http://schema.org/WebPage, http://schema.org/WPHeader, etc.  As well as more specific mark-up such as http://schema.org/Book, http://schema.org/BlogPosting.  Example: [Das Buch ist tot, es lebe das Buch](http://strassen-030.de/es-lebe-das-buch /)
