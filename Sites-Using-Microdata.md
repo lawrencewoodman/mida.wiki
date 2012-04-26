@@ -1,6 +1,8 @@
 There are not many sites using Microdata, so here is a list of a few that this library can be tested with.  Please add any further sites to the top.
 
 ### Using [schema.org](http://schema.org) Vocabularies
+* [Ebizindia](http://www.ebizindia.com/) An Internet marketing company uses author markup to get owner's Google profile photo displaying in the results. Example: [Search for Ebizindia on Google](http://www.google.com/?q=ebizindia)
+* [CTS Wholesale Sunglasses](http://www.CTSwholesaleSunglasses.com/) An online wholesale sunglasses store using microdata for customer reviews. Example: [Wholesale Sunglass Reviews](http://reviews.CTSwholesaleSunglasses.com/)
 * [Voyagepedia](http://fr.voyagepedia.org/) A French travel encyclopedia using mainly Microdata for tourist attractions and guides. Example: [Guide to Seychelles](http://fr.voyagepedia.org/voyage-seychelles) 
 * [US Insurance Net](http://www.usinsurancenet.com/) Microdata mainly used for insurance company reviews.  Example: [Progressive Insurance Reviews](http://usinsurancenet.com/reviews/progressive/). 
 * [The Telegraph](http://www.telegraph.co.uk/) A British Newspaper marking up its restaurant reviews.  Example: [Bunga Bunga, London, restaurant review](http://www.telegraph.co.uk/foodanddrink/restaurants/8749302/Bunga-Bunga-London-restaurant-review.html).  _Is marked up slightly incorrectly, where they have put the address and contact details in the reviewBody, instead of separating it out and marking that up separately_.
