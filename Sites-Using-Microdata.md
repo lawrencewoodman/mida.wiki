@@ -1,7 +1,7 @@
 There are not many sites using Microdata, so here is a list of a few that this library can be tested with.  Please add any further sites to the top.
 
 ### Using [schema.org](http://schema.org) Vocabularies
-* [Ephesus Breeze Tours] (http://ephesusbreeze.com) A Turkish tour operator, using microdata for marking up : TravelAgent, TravelAction, TouristAttraction, Places, Person on reviews, Prices etc.
+* [Ephesus Breeze Tours] (http://ephesusbreeze.com) A Turkish tour operator, using microdata for marking up : TravelAgent, TravelAction, TouristAttraction, Places, Person on reviews, Prices etc. TravelAction example on [Istanbul Ephesus Tour] (http://ephesusbreeze.com/ephesus/tours/istanbul-ephesus) page.
 * [Matériel Grand Format] (http://www.materiel-grand-format.fr) The first French plotter reseller in Europe , uses microdata for marking up products, prices, customer feedback and reviews. Example for product: [HP Designjet T920](http://www.materiel-grand-format.fr/boutique/traceur/traceur-hp-designjet-t920.html). Example for review: [Canon PF-03](http://www.materiel-grand-format.fr/boutique/consommables/canon/ipf-610/pf03-tete-impression-traceur-canon-ipf-%10-lp.html).
 * [European Hair Transplant] (http://europeanhairtransplant.se) A swedish/Polish clinic, uses microdata for marking up persons, places, prices etc
 * [The Holiday Place] (http://holidayplace.co.uk/about/customer-feedback) An independent tour operator in the United Kingdom, specialist crafting tailor made holidays and multi-centre escapes, uses microdata to display customer feedback and hotel reviews.
