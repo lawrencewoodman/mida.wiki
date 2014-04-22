@@ -1,4 +1,4 @@
-There are not many sites using Microdata, so here is a list of a few that this library can be tested with.  Please add any further sites to the top.
+Number of sites using Microdata and other formats are growing day by day. End of 2013 there has been 1,779,935 domains detected with 4,264,562,758 entities (mixed formats). To be specific, there are 463,539 domains, 276,348,609 URLs, with 1,964,777,851 entities using Microdata format. So here is a list of a few that this library can be tested with. Please add any further sites to the top.
 
 ### Using [schema.org](http://schema.org) Vocabularies
 * [Ephesus Breeze Tours] (http://ephesusbreeze.com) A Turkish tour operator, using microdata for marking up : TravelAgent, TravelAction, TouristAttraction, Places, Person on reviews, Prices etc. TravelAction example on [Istanbul Ephesus Tour] (http://ephesusbreeze.com/ephesus/tours/istanbul-ephesus) page.
