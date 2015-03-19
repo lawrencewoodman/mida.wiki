@@ -2,7 +2,6 @@ Number of sites using Microdata and other formats are growing day by day. End of
 
 ### Using [schema.org](http://schema.org) Vocabularies
 * [doulas.club](http://doulas.club/) A brazilian catalog of doulas, uses microdata on its home page and on each of the profile pages ([here's an example](http://doulas.club/carla-ferro)).
-* [Maintenance Traceurs] (http://www.emaging.fr/maintenance-traceur-hp/maintenance-traceur/) The first maintenance plotter in France, uses microdata on contact page,[HP Designjet T520](http://www.emaging.fr/traceurs/traceurs-hp-a0/traceur-hp-t520-a0/).
 * [Ephesus Breeze Tours] (http://ephesusbreeze.com) A Turkish tour operator, using microdata for marking up : TravelAgent, TravelAction, TouristAttraction, Places, Person on reviews, Prices etc. TravelAction example on [Ephesus Tours from Kusadasi] (http://ephesusbreeze.com/ephesus/tours/kusadasi-ephesus-fullday) page.
 * [Matériel Grand Format] (http://www.materiel-grand-format.fr) The first French plotter reseller in Europe , uses microdata for marking up products, prices, customer feedback and reviews. Example for product: [HP Designjet T920](http://www.materiel-grand-format.fr/boutique/traceur/traceur-hp-designjet-t920.html). Example for review: [Canon PF-03](http://www.materiel-grand-format.fr/boutique/consommables/canon/ipf-610/pf03-tete-impression-traceur-canon-ipf-%10-lp.html).
 * [European Hair Transplant] (http://europeanhairtransplant.se) A swedish/Polish clinic, uses microdata for marking up persons, places, prices etc
